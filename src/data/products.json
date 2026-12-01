@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "dummy-172",
+    "name": "Blue Women's Handbag",
+    "brand": "Fashionista",
+    "category": "Designer Bags",
+    "price": 90,
+    "color": "#a58970",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "sizes": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "stock": 76,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Noir",
+        "hex": "#a58970"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#2b2a27"
+      }
+    ],
+    "images": [
+      "/products/dummy-172/1.webp",
+      "/products/dummy-172/2.webp",
+      "/products/dummy-172/3.webp"
+    ],
+    "thumbnail": "/products/dummy-172/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashionista",
+      "Stock: 76",
+      "Dimensions: 14.12 × 11.89 × 25.69 mm"
+    ],
+    "rating": 2.92,
+    "sku": "WOM-FAS-BLU-172",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/172"
+  },
+  {
+    "id": "dummy-173",
+    "name": "Heshe Women's Leather Bag",
+    "brand": "Heshe",
+    "category": "Designer Bags",
+    "price": 234,
+    "color": "#a58970",
+    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "sizes": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "stock": 99,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Noir",
+        "hex": "#a58970"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#2b2a27"
+      }
+    ],
+    "images": [
+      "/products/dummy-173/1.webp",
+      "/products/dummy-173/2.webp",
+      "/products/dummy-173/3.webp"
+    ],
+    "thumbnail": "/products/dummy-173/thumbnail.webp",
+    "specifications": [
+      "Brand: Heshe",
+      "Stock: 99",
+      "Dimensions: 28.66 × 20.56 × 6.62 mm"
+    ],
+    "rating": 4.92,
+    "sku": "WOM-HES-HES-173",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/173"
+  },
+  {
+    "id": "dummy-174",
+    "name": "Prada Women Bag",
+    "brand": "Prada",
+    "category": "Designer Bags",
+    "price": 1080,
+    "color": "#a58970",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "sizes": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "stock": 75,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Noir",
+        "hex": "#a58970"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#2b2a27"
+      }
+    ],
+    "images": [
+      "/products/dummy-174/1.webp",
+      "/products/dummy-174/2.webp",
+      "/products/dummy-174/3.webp"
+    ],
+    "thumbnail": "/products/dummy-174/thumbnail.webp",
+    "specifications": [
+      "Brand: Prada",
+      "Stock: 75",
+      "Dimensions: 21.84 × 22.19 × 13.41 mm"
+    ],
+    "rating": 2.71,
+    "sku": "WOM-PRA-PRA-174",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/174"
+  },
+  {
+    "id": "dummy-175",
+    "name": "White Faux Leather Backpack",
+    "brand": "Urban Chic",
+    "category": "Designer Bags",
+    "price": 72,
+    "color": "#a58970",
+    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "sizes": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "stock": 39,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Noir",
+        "hex": "#a58970"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#2b2a27"
+      }
+    ],
+    "images": [
+      "/products/dummy-175/1.webp",
+      "/products/dummy-175/2.webp",
+      "/products/dummy-175/3.webp"
+    ],
+    "thumbnail": "/products/dummy-175/thumbnail.webp",
+    "specifications": [
+      "Brand: Urban Chic",
+      "Stock: 39",
+      "Dimensions: 14.31 × 23.29 × 28.91 mm"
+    ],
+    "rating": 3.36,
+    "sku": "WOM-URB-WHI-175",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/175"
+  },
+  {
+    "id": "dummy-176",
+    "name": "Women Handbag Black",
+    "brand": "Elegance Collection",
+    "category": "Designer Bags",
+    "price": 108,
+    "color": "#a58970",
+    "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+    "sizes": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "stock": 11,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Noir",
+        "hex": "#a58970"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#2b2a27"
+      }
+    ],
+    "images": [
+      "/products/dummy-176/1.webp",
+      "/products/dummy-176/2.webp",
+      "/products/dummy-176/3.webp"
+    ],
+    "thumbnail": "/products/dummy-176/thumbnail.webp",
+    "specifications": [
+      "Brand: Elegance Collection",
+      "Stock: 11",
+      "Dimensions: 29.76 × 12.34 × 15.82 mm"
+    ],
+    "rating": 2.89,
+    "sku": "WOM-ELE-WOM-176",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/176"
+  },
+  {
+    "id": "dummy-93",
+    "name": "Brown Leather Belt Watch",
+    "brand": "Fashion Timepieces",
+    "category": "Watches",
+    "price": 162,
+    "color": "#b79a62",
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 32,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Champagne",
+        "hex": "#b79a62"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#c7a96f"
+      }
+    ],
+    "images": [
+      "/products/dummy-93/1.webp",
+      "/products/dummy-93/2.webp",
+      "/products/dummy-93/3.webp"
+    ],
+    "thumbnail": "/products/dummy-93/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Timepieces",
+      "Stock: 32",
+      "Dimensions: 16.65 × 6.15 × 20.18 mm"
+    ],
+    "rating": 4.19,
+    "sku": "MEN-FAS-BRO-093",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/93"
+  },
+  {
+    "id": "dummy-94",
+    "name": "Longines Master Collection",
+    "brand": "Longines",
+    "category": "Watches",
+    "price": 2700,
+    "color": "#b79a62",
+    "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 100,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Champagne",
+        "hex": "#b79a62"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#c7a96f"
+      }
+    ],
+    "images": [
+      "/products/dummy-94/1.webp",
+      "/products/dummy-94/2.webp",
+      "/products/dummy-94/3.webp"
+    ],
+    "thumbnail": "/products/dummy-94/thumbnail.webp",
+    "specifications": [
+      "Brand: Longines",
+      "Stock: 100",
+      "Dimensions: 15.39 × 10.06 × 20.32 mm"
+    ],
+    "rating": 3.87,
+    "sku": "MEN-LON-LON-094",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/94"
+  },
+  {
+    "id": "dummy-95",
+    "name": "Rolex Cellini Date Black Dial",
+    "brand": "Rolex",
+    "category": "Watches",
+    "price": 16200,
+    "color": "#b79a62",
+    "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 40,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Champagne",
+        "hex": "#b79a62"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#c7a96f"
+      }
+    ],
+    "images": [
+      "/products/dummy-95/1.webp",
+      "/products/dummy-95/2.webp",
+      "/products/dummy-95/3.webp"
+    ],
+    "thumbnail": "/products/dummy-95/thumbnail.webp",
+    "specifications": [
+      "Brand: Rolex",
+      "Stock: 40",
+      "Dimensions: 13.46 × 26.1 × 17.9 mm"
+    ],
+    "rating": 4.97,
+    "sku": "MEN-ROL-ROL-095",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/95"
+  },
+  {
+    "id": "dummy-96",
+    "name": "Rolex Cellini Moonphase",
+    "brand": "Rolex",
+    "category": "Watches",
+    "price": 23400,
+    "color": "#b79a62",
+    "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 36,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Champagne",
+        "hex": "#b79a62"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#c7a96f"
+      }
+    ],
+    "images": [
+      "/products/dummy-96/1.webp",
+      "/products/dummy-96/2.webp",
+      "/products/dummy-96/3.webp"
+    ],
+    "thumbnail": "/products/dummy-96/thumbnail.webp",
+    "specifications": [
+      "Brand: Rolex",
+      "Stock: 36",
+      "Dimensions: 26.06 × 25.19 × 13.17 mm"
+    ],
+    "rating": 2.58,
+    "sku": "MEN-ROL-ROL-096",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/96"
+  },
+  {
+    "id": "dummy-97",
+    "name": "Rolex Datejust",
+    "brand": "Rolex",
+    "category": "Watches",
+    "price": 19800,
+    "color": "#b79a62",
+    "description": "The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and reliability, it's a symbol of Rolex's watchmaking excellence.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 86,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Champagne",
+        "hex": "#b79a62"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#c7a96f"
+      }
+    ],
+    "images": [
+      "/products/dummy-97/1.webp",
+      "/products/dummy-97/2.webp",
+      "/products/dummy-97/3.webp"
+    ],
+    "thumbnail": "/products/dummy-97/thumbnail.webp",
+    "specifications": [
+      "Brand: Rolex",
+      "Stock: 86",
+      "Dimensions: 23.11 × 19.97 × 27.04 mm"
+    ],
+    "rating": 3.66,
+    "sku": "MEN-ROL-ROL-097",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/97"
+  },
+  {
+    "id": "dummy-98",
+    "name": "Rolex Submariner Watch",
+    "brand": "Rolex",
+    "category": "Watches",
+    "price": 25200,
+    "color": "#b79a62",
+    "description": "The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resistance, it's a symbol of adventure and exploration.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 55,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Champagne",
+        "hex": "#b79a62"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#c7a96f"
+      }
+    ],
+    "images": [
+      "/products/dummy-98/1.webp",
+      "/products/dummy-98/2.webp",
+      "/products/dummy-98/3.webp"
+    ],
+    "thumbnail": "/products/dummy-98/thumbnail.webp",
+    "specifications": [
+      "Brand: Rolex",
+      "Stock: 55",
+      "Dimensions: 17.69 × 12.48 × 8.75 mm"
+    ],
+    "rating": 2.69,
+    "sku": "MEN-ROL-ROL-098",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/98"
+  },
+  {
+    "id": "dummy-190",
+    "name": "IWC Ingenieur Automatic Steel",
+    "brand": "IWC",
+    "category": "Watches",
+    "price": 9000,
+    "color": "#c8a56d",
+    "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 90,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Gold",
+        "hex": "#c8a56d"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#d1b57d"
+      }
+    ],
+    "images": [
+      "/products/dummy-190/1.webp",
+      "/products/dummy-190/2.webp",
+      "/products/dummy-190/3.webp"
+    ],
+    "thumbnail": "/products/dummy-190/thumbnail.webp",
+    "specifications": [
+      "Brand: IWC",
+      "Stock: 90",
+      "Dimensions: 24.77 × 24.66 × 6.09 mm"
+    ],
+    "rating": 2.93,
+    "sku": "WOM-IWC-ING-190",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/190"
+  },
+  {
+    "id": "dummy-191",
+    "name": "Rolex Cellini Moonphase",
+    "brand": "Rolex",
+    "category": "Watches",
+    "price": 28800,
+    "color": "#c8a56d",
+    "description": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 52,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Gold",
+        "hex": "#c8a56d"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#d1b57d"
+      }
+    ],
+    "images": [
+      "/products/dummy-191/1.webp",
+      "/products/dummy-191/2.webp",
+      "/products/dummy-191/3.webp"
+    ],
+    "thumbnail": "/products/dummy-191/thumbnail.webp",
+    "specifications": [
+      "Brand: Rolex",
+      "Stock: 52",
+      "Dimensions: 12.5 × 20.63 × 25.04 mm"
+    ],
+    "rating": 3.83,
+    "sku": "WOM-ROL-ROL-191",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/191"
+  },
+  {
+    "id": "dummy-192",
+    "name": "Rolex Datejust Women",
+    "brand": "Rolex",
+    "category": "Watches",
+    "price": 19800,
+    "color": "#c8a56d",
+    "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 4,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Gold",
+        "hex": "#c8a56d"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#d1b57d"
+      }
+    ],
+    "images": [
+      "/products/dummy-192/1.webp",
+      "/products/dummy-192/2.webp",
+      "/products/dummy-192/3.webp"
+    ],
+    "thumbnail": "/products/dummy-192/thumbnail.webp",
+    "specifications": [
+      "Brand: Rolex",
+      "Stock: 4",
+      "Dimensions: 23.23 × 7.19 × 28.95 mm"
+    ],
+    "rating": 2.86,
+    "sku": "WOM-ROL-ROL-192",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/192"
+  },
+  {
+    "id": "dummy-193",
+    "name": "Watch Gold for Women",
+    "brand": "Fashion Gold",
+    "category": "Watches",
+    "price": 1440,
+    "color": "#c8a56d",
+    "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 0,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Gold",
+        "hex": "#c8a56d"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#d1b57d"
+      }
+    ],
+    "images": [
+      "/products/dummy-193/1.webp",
+      "/products/dummy-193/2.webp",
+      "/products/dummy-193/3.webp"
+    ],
+    "thumbnail": "/products/dummy-193/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Gold",
+      "Stock: 0",
+      "Dimensions: 18.85 × 28.59 × 7.21 mm"
+    ],
+    "rating": 4.24,
+    "sku": "WOM-FAS-WAT-193",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/193"
+  },
+  {
+    "id": "dummy-194",
+    "name": "Women's Wrist Watch",
+    "brand": "Fashion Co.",
+    "category": "Watches",
+    "price": 234,
+    "color": "#c8a56d",
+    "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+    "sizes": [
+      "36 mm",
+      "40 mm",
+      "42 mm"
+    ],
+    "stock": 12,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Gold",
+        "hex": "#c8a56d"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#d1b57d"
+      }
+    ],
+    "images": [
+      "/products/dummy-194/1.webp",
+      "/products/dummy-194/2.webp",
+      "/products/dummy-194/3.webp"
+    ],
+    "thumbnail": "/products/dummy-194/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Co.",
+      "Stock: 12",
+      "Dimensions: 26.1 × 22.03 × 21.61 mm"
+    ],
+    "rating": 3.52,
+    "sku": "WOM-FAS-WOM-194",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/194"
+  },
+  {
+    "id": "dummy-6",
+    "name": "Calvin Klein CK One",
+    "brand": "Calvin Klein",
+    "category": "Perfumes",
+    "price": 90,
+    "color": "#d8c8a5",
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "sizes": [
+      "30 ml",
+      "50 ml",
+      "100 ml"
+    ],
+    "stock": 29,
+    "shape": "cylinder",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Glass",
+        "hex": "#d8c8a5"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#b9a889"
+      }
+    ],
+    "images": [
+      "/products/dummy-6/1.webp",
+      "/products/dummy-6/2.webp",
+      "/products/dummy-6/3.webp"
+    ],
+    "thumbnail": "/products/dummy-6/thumbnail.webp",
+    "specifications": [
+      "Brand: Calvin Klein",
+      "Stock: 29",
+      "Dimensions: 29.36 × 27.76 × 20.72 mm"
+    ],
+    "rating": 4.37,
+    "sku": "FRA-CAL-CAL-006",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/6"
+  },
+  {
+    "id": "dummy-7",
+    "name": "Chanel Coco Noir Eau De",
+    "brand": "Chanel",
+    "category": "Perfumes",
+    "price": 234,
+    "color": "#d8c8a5",
+    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "sizes": [
+      "30 ml",
+      "50 ml",
+      "100 ml"
+    ],
+    "stock": 58,
+    "shape": "cylinder",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Glass",
+        "hex": "#d8c8a5"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#b9a889"
+      }
+    ],
+    "images": [
+      "/products/dummy-7/1.webp",
+      "/products/dummy-7/2.webp",
+      "/products/dummy-7/3.webp"
+    ],
+    "thumbnail": "/products/dummy-7/thumbnail.webp",
+    "specifications": [
+      "Brand: Chanel",
+      "Stock: 58",
+      "Dimensions: 24.5 × 25.7 × 25.98 mm"
+    ],
+    "rating": 4.26,
+    "sku": "FRA-CHA-CHA-007",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/7"
+  },
+  {
+    "id": "dummy-8",
+    "name": "Dior J'adore",
+    "brand": "Dior",
+    "category": "Perfumes",
+    "price": 162,
+    "color": "#d8c8a5",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "sizes": [
+      "30 ml",
+      "50 ml",
+      "100 ml"
+    ],
+    "stock": 98,
+    "shape": "cylinder",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Glass",
+        "hex": "#d8c8a5"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#b9a889"
+      }
+    ],
+    "images": [
+      "/products/dummy-8/1.webp",
+      "/products/dummy-8/2.webp",
+      "/products/dummy-8/3.webp"
+    ],
+    "thumbnail": "/products/dummy-8/thumbnail.webp",
+    "specifications": [
+      "Brand: Dior",
+      "Stock: 98",
+      "Dimensions: 27.67 × 28.28 × 11.83 mm"
+    ],
+    "rating": 3.8,
+    "sku": "FRA-DIO-DIO-008",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/8"
+  },
+  {
+    "id": "dummy-9",
+    "name": "Dolce Shine Eau de",
+    "brand": "Dolce & Gabbana",
+    "category": "Perfumes",
+    "price": 126,
+    "color": "#d8c8a5",
+    "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+    "sizes": [
+      "30 ml",
+      "50 ml",
+      "100 ml"
+    ],
+    "stock": 4,
+    "shape": "cylinder",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Glass",
+        "hex": "#d8c8a5"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#b9a889"
+      }
+    ],
+    "images": [
+      "/products/dummy-9/1.webp",
+      "/products/dummy-9/2.webp",
+      "/products/dummy-9/3.webp"
+    ],
+    "thumbnail": "/products/dummy-9/thumbnail.webp",
+    "specifications": [
+      "Brand: Dolce & Gabbana",
+      "Stock: 4",
+      "Dimensions: 27.28 × 29.88 × 18.3 mm"
+    ],
+    "rating": 3.96,
+    "sku": "FRA-DOL-DOL-009",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/9"
+  },
+  {
+    "id": "dummy-10",
+    "name": "Gucci Bloom Eau de",
+    "brand": "Gucci",
+    "category": "Perfumes",
+    "price": 144,
+    "color": "#d8c8a5",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "sizes": [
+      "30 ml",
+      "50 ml",
+      "100 ml"
+    ],
+    "stock": 91,
+    "shape": "cylinder",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Glass",
+        "hex": "#d8c8a5"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#b9a889"
+      }
+    ],
+    "images": [
+      "/products/dummy-10/1.webp",
+      "/products/dummy-10/2.webp",
+      "/products/dummy-10/3.webp"
+    ],
+    "thumbnail": "/products/dummy-10/thumbnail.webp",
+    "specifications": [
+      "Brand: Gucci",
+      "Stock: 91",
+      "Dimensions: 20.92 × 21.68 × 11.2 mm"
+    ],
+    "rating": 2.74,
+    "sku": "FRA-GUC-GUC-010",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/10"
+  },
+  {
+    "id": "dummy-154",
+    "name": "Black Sun Glasses",
+    "brand": "Fashion Shades",
+    "category": "Premium Accessories",
+    "price": 54,
+    "color": "#4d504b",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 60,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Black",
+        "hex": "#4d504b"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#252725"
+      }
+    ],
+    "images": [
+      "/products/dummy-154/1.webp",
+      "/products/dummy-154/2.webp",
+      "/products/dummy-154/3.webp"
+    ],
+    "thumbnail": "/products/dummy-154/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Shades",
+      "Stock: 60",
+      "Dimensions: 18.51 × 15.69 × 10.11 mm"
+    ],
+    "rating": 4.41,
+    "sku": "SUN-FAS-BLA-154",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/154"
+  },
+  {
+    "id": "dummy-155",
+    "name": "Classic Sun Glasses",
+    "brand": "Fashion Shades",
+    "category": "Premium Accessories",
+    "price": 45,
+    "color": "#4d504b",
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 1,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Black",
+        "hex": "#4d504b"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#252725"
+      }
+    ],
+    "images": [
+      "/products/dummy-155/1.webp",
+      "/products/dummy-155/2.webp",
+      "/products/dummy-155/3.webp"
+    ],
+    "thumbnail": "/products/dummy-155/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Shades",
+      "Stock: 1",
+      "Dimensions: 19.87 × 16.73 × 11.07 mm"
+    ],
+    "rating": 3.86,
+    "sku": "SUN-FAS-CLA-155",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/155"
+  },
+  {
+    "id": "dummy-156",
+    "name": "Green and Black Glasses",
+    "brand": "Fashion Shades",
+    "category": "Premium Accessories",
+    "price": 63,
+    "color": "#4d504b",
+    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 24,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Black",
+        "hex": "#4d504b"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#252725"
+      }
+    ],
+    "images": [
+      "/products/dummy-156/1.webp",
+      "/products/dummy-156/2.webp",
+      "/products/dummy-156/3.webp"
+    ],
+    "thumbnail": "/products/dummy-156/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Shades",
+      "Stock: 24",
+      "Dimensions: 26.13 × 9.8 × 25.94 mm"
+    ],
+    "rating": 4.55,
+    "sku": "SUN-FAS-GRE-156",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/156"
+  },
+  {
+    "id": "dummy-157",
+    "name": "Party Glasses",
+    "brand": "Fashion Fun",
+    "category": "Premium Accessories",
+    "price": 36,
+    "color": "#4d504b",
+    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 86,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Black",
+        "hex": "#4d504b"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#252725"
+      }
+    ],
+    "images": [
+      "/products/dummy-157/1.webp",
+      "/products/dummy-157/2.webp",
+      "/products/dummy-157/3.webp"
+    ],
+    "thumbnail": "/products/dummy-157/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Fun",
+      "Stock: 86",
+      "Dimensions: 19.59 × 22.06 × 27.53 mm"
+    ],
+    "rating": 2.79,
+    "sku": "SUN-FAS-PAR-157",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/157"
+  },
+  {
+    "id": "dummy-158",
+    "name": "Sunglasses",
+    "brand": "Fashion Shades",
+    "category": "Premium Accessories",
+    "price": 41,
+    "color": "#4d504b",
+    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 27,
+    "shape": "torus",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Black",
+        "hex": "#4d504b"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#252725"
+      }
+    ],
+    "images": [
+      "/products/dummy-158/1.webp",
+      "/products/dummy-158/2.webp",
+      "/products/dummy-158/3.webp"
+    ],
+    "thumbnail": "/products/dummy-158/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Shades",
+      "Stock: 27",
+      "Dimensions: 16.15 × 24.59 × 10.31 mm"
+    ],
+    "rating": 3.02,
+    "sku": "SUN-FAS-SUN-158",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/158"
+  },
+  {
+    "id": "dummy-182",
+    "name": "Green Crystal Earring",
+    "brand": null,
+    "category": "Premium Accessories",
+    "price": 54,
+    "color": "#b7bdc1",
+    "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 54,
+    "shape": "sphere",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Silver",
+        "hex": "#b7bdc1"
+      },
+      {
+        "id": "secondary",
+        "name": "Polished silver",
+        "hex": "#aeb5b8"
+      }
+    ],
+    "images": [
+      "/products/dummy-182/1.webp",
+      "/products/dummy-182/2.webp",
+      "/products/dummy-182/3.webp"
+    ],
+    "thumbnail": "/products/dummy-182/thumbnail.webp",
+    "specifications": [
+      "Category: Premium Accessories",
+      "Stock: 54",
+      "Dimensions: 14.61 × 22.92 × 12.52 mm"
+    ],
+    "rating": 3.96,
+    "sku": "WOM-BRD-GRE-182",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/182"
+  },
+  {
+    "id": "dummy-183",
+    "name": "Green Oval Earring",
+    "brand": null,
+    "category": "Premium Accessories",
+    "price": 45,
+    "color": "#b7bdc1",
+    "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 73,
+    "shape": "sphere",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Silver",
+        "hex": "#b7bdc1"
+      },
+      {
+        "id": "secondary",
+        "name": "Polished silver",
+        "hex": "#aeb5b8"
+      }
+    ],
+    "images": [
+      "/products/dummy-183/1.webp",
+      "/products/dummy-183/2.webp",
+      "/products/dummy-183/3.webp"
+    ],
+    "thumbnail": "/products/dummy-183/thumbnail.webp",
+    "specifications": [
+      "Category: Premium Accessories",
+      "Stock: 73",
+      "Dimensions: 8.48 × 6.24 × 5.72 mm"
+    ],
+    "rating": 3.57,
+    "sku": "WOM-BRD-GRE-183",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/183"
+  },
+  {
+    "id": "dummy-184",
+    "name": "Tropical Earring",
+    "brand": null,
+    "category": "Premium Accessories",
+    "price": 36,
+    "color": "#b7bdc1",
+    "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 1,
+    "shape": "sphere",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Silver",
+        "hex": "#b7bdc1"
+      },
+      {
+        "id": "secondary",
+        "name": "Polished silver",
+        "hex": "#aeb5b8"
+      }
+    ],
+    "images": [
+      "/products/dummy-184/1.webp",
+      "/products/dummy-184/2.webp",
+      "/products/dummy-184/3.webp"
+    ],
+    "thumbnail": "/products/dummy-184/thumbnail.webp",
+    "specifications": [
+      "Category: Premium Accessories",
+      "Stock: 1",
+      "Dimensions: 14.99 × 15.76 × 16.09 mm"
+    ],
+    "rating": 4.4,
+    "sku": "WOM-BRD-TRO-184",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/184"
+  },
+  {
+    "id": "dummy-88",
+    "name": "Nike Air Jordan 1 Red And Black",
+    "brand": "Nike",
+    "category": "Premium Accessories",
+    "price": 270,
+    "color": "#7d6857",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 7,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Leather",
+        "hex": "#7d6857"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#55483e"
+      }
+    ],
+    "images": [
+      "/products/dummy-88/1.webp",
+      "/products/dummy-88/2.webp",
+      "/products/dummy-88/3.webp",
+      "/products/dummy-88/4.webp"
+    ],
+    "thumbnail": "/products/dummy-88/thumbnail.webp",
+    "specifications": [
+      "Brand: Nike",
+      "Stock: 7",
+      "Dimensions: 17.44 × 9.52 × 27 mm"
+    ],
+    "rating": 4.77,
+    "sku": "MEN-NIK-NIK-088",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/88"
+  },
+  {
+    "id": "dummy-89",
+    "name": "Nike Baseball Cleats",
+    "brand": "Nike",
+    "category": "Premium Accessories",
+    "price": 144,
+    "color": "#7d6857",
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 12,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Leather",
+        "hex": "#7d6857"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#55483e"
+      }
+    ],
+    "images": [
+      "/products/dummy-89/1.webp",
+      "/products/dummy-89/2.webp",
+      "/products/dummy-89/3.webp",
+      "/products/dummy-89/4.webp"
+    ],
+    "thumbnail": "/products/dummy-89/thumbnail.webp",
+    "specifications": [
+      "Brand: Nike",
+      "Stock: 12",
+      "Dimensions: 11.75 × 26.65 × 19.6 mm"
+    ],
+    "rating": 3.88,
+    "sku": "MEN-NIK-NIK-089",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/89"
+  },
+  {
+    "id": "dummy-90",
+    "name": "Puma Future Rider Trainers",
+    "brand": "Puma",
+    "category": "Premium Accessories",
+    "price": 162,
+    "color": "#7d6857",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 90,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Leather",
+        "hex": "#7d6857"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#55483e"
+      }
+    ],
+    "images": [
+      "/products/dummy-90/1.webp",
+      "/products/dummy-90/2.webp",
+      "/products/dummy-90/3.webp",
+      "/products/dummy-90/4.webp"
+    ],
+    "thumbnail": "/products/dummy-90/thumbnail.webp",
+    "specifications": [
+      "Brand: Puma",
+      "Stock: 90",
+      "Dimensions: 17.45 × 15.58 × 23.13 mm"
+    ],
+    "rating": 4.9,
+    "sku": "MEN-PUM-PUM-090",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/90"
+  },
+  {
+    "id": "dummy-91",
+    "name": "Sports Sneakers Off White & Red",
+    "brand": "Off White",
+    "category": "Premium Accessories",
+    "price": 216,
+    "color": "#7d6857",
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 17,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Leather",
+        "hex": "#7d6857"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#55483e"
+      }
+    ],
+    "images": [
+      "/products/dummy-91/1.webp",
+      "/products/dummy-91/2.webp",
+      "/products/dummy-91/3.webp",
+      "/products/dummy-91/4.webp"
+    ],
+    "thumbnail": "/products/dummy-91/thumbnail.webp",
+    "specifications": [
+      "Brand: Off White",
+      "Stock: 17",
+      "Dimensions: 14.37 × 23.44 × 12.84 mm"
+    ],
+    "rating": 4.77,
+    "sku": "MEN-OFF-SPO-091",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/91"
+  },
+  {
+    "id": "dummy-92",
+    "name": "Sports Sneakers Off White Red",
+    "brand": "Off White",
+    "category": "Premium Accessories",
+    "price": 198,
+    "color": "#7d6857",
+    "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 62,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Leather",
+        "hex": "#7d6857"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#55483e"
+      }
+    ],
+    "images": [
+      "/products/dummy-92/1.webp",
+      "/products/dummy-92/2.webp",
+      "/products/dummy-92/3.webp",
+      "/products/dummy-92/4.webp"
+    ],
+    "thumbnail": "/products/dummy-92/thumbnail.webp",
+    "specifications": [
+      "Brand: Off White",
+      "Stock: 62",
+      "Dimensions: 21.43 × 9.86 × 28.5 mm"
+    ],
+    "rating": 4.69,
+    "sku": "MEN-OFF-SPO-092",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/92"
+  },
+  {
+    "id": "dummy-185",
+    "name": "Black & Brown Slipper",
+    "brand": "Comfort Trends",
+    "category": "Premium Accessories",
+    "price": 36,
+    "color": "#b59a79",
+    "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 3,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Warm leather",
+        "hex": "#b59a79"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#8f7357"
+      }
+    ],
+    "images": [
+      "/products/dummy-185/1.webp",
+      "/products/dummy-185/2.webp",
+      "/products/dummy-185/3.webp",
+      "/products/dummy-185/4.webp"
+    ],
+    "thumbnail": "/products/dummy-185/thumbnail.webp",
+    "specifications": [
+      "Brand: Comfort Trends",
+      "Stock: 3",
+      "Dimensions: 21.35 × 26.21 × 17 mm"
+    ],
+    "rating": 2.53,
+    "sku": "WOM-COM-BLA-185",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/185"
+  },
+  {
+    "id": "dummy-186",
+    "name": "Calvin Klein Heel Shoes",
+    "brand": "Calvin Klein",
+    "category": "Premium Accessories",
+    "price": 144,
+    "color": "#b59a79",
+    "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 93,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Warm leather",
+        "hex": "#b59a79"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#8f7357"
+      }
+    ],
+    "images": [
+      "/products/dummy-186/1.webp",
+      "/products/dummy-186/2.webp",
+      "/products/dummy-186/3.webp",
+      "/products/dummy-186/4.webp"
+    ],
+    "thumbnail": "/products/dummy-186/thumbnail.webp",
+    "specifications": [
+      "Brand: Calvin Klein",
+      "Stock: 93",
+      "Dimensions: 29.12 × 20.94 × 20.65 mm"
+    ],
+    "rating": 4.92,
+    "sku": "WOM-CAL-CAL-186",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/186"
+  },
+  {
+    "id": "dummy-187",
+    "name": "Golden Shoes Woman",
+    "brand": "Fashion Diva",
+    "category": "Premium Accessories",
+    "price": 90,
+    "color": "#b59a79",
+    "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 88,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Warm leather",
+        "hex": "#b59a79"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#8f7357"
+      }
+    ],
+    "images": [
+      "/products/dummy-187/1.webp",
+      "/products/dummy-187/2.webp",
+      "/products/dummy-187/3.webp",
+      "/products/dummy-187/4.webp"
+    ],
+    "thumbnail": "/products/dummy-187/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Diva",
+      "Stock: 88",
+      "Dimensions: 16.38 × 20.06 × 8.8 mm"
+    ],
+    "rating": 3.26,
+    "sku": "WOM-FAS-GOL-187",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/187"
+  },
+  {
+    "id": "dummy-188",
+    "name": "Pampi Shoes",
+    "brand": "Pampi",
+    "category": "Premium Accessories",
+    "price": 54,
+    "color": "#b59a79",
+    "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 49,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Warm leather",
+        "hex": "#b59a79"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#8f7357"
+      }
+    ],
+    "images": [
+      "/products/dummy-188/1.webp",
+      "/products/dummy-188/2.webp",
+      "/products/dummy-188/3.webp",
+      "/products/dummy-188/4.webp"
+    ],
+    "thumbnail": "/products/dummy-188/thumbnail.webp",
+    "specifications": [
+      "Brand: Pampi",
+      "Stock: 49",
+      "Dimensions: 29.43 × 22.65 × 16.12 mm"
+    ],
+    "rating": 3.05,
+    "sku": "WOM-PAM-PAM-188",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/188"
+  },
+  {
+    "id": "dummy-189",
+    "name": "Red Shoes",
+    "brand": "Fashion Express",
+    "category": "Premium Accessories",
+    "price": 63,
+    "color": "#b59a79",
+    "description": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 7,
+    "shape": "box",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Warm leather",
+        "hex": "#b59a79"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#8f7357"
+      }
+    ],
+    "images": [
+      "/products/dummy-189/1.webp",
+      "/products/dummy-189/2.webp",
+      "/products/dummy-189/3.webp",
+      "/products/dummy-189/4.webp"
+    ],
+    "thumbnail": "/products/dummy-189/thumbnail.webp",
+    "specifications": [
+      "Brand: Fashion Express",
+      "Stock: 7",
+      "Dimensions: 15.21 × 11.62 × 22.63 mm"
+    ],
+    "rating": 3.25,
+    "sku": "WOM-FAS-SHO-189",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/189"
+  },
+  {
+    "id": "dummy-1",
+    "name": "Essence Mascara Lash Princess",
+    "brand": "Essence",
+    "category": "Premium Accessories",
+    "price": 18,
+    "color": "#9a5f5f",
+    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 99,
+    "shape": "cylinder",
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Velvet red",
+        "hex": "#9a5f5f"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary finish",
+        "hex": "#7d4646"
+      }
+    ],
+    "images": [
+      "/products/dummy-1/1.webp"
+    ],
+    "thumbnail": "/products/dummy-1/thumbnail.webp",
+    "specifications": [
+      "Brand: Essence",
+      "Stock: 99",
+      "Dimensions: 15.14 × 13.08 × 22.99 mm"
+    ],
+    "rating": 2.56,
+    "sku": "BEA-ESS-ESS-001",
+    "source": "DummyJSON",
+    "sourceUrl": "https://dummyjson.com/products/1"
+  }
+]
